@@ -1,0 +1,303 @@
+/* Styling for Huokaing Thara FC Contact Page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Khmer OS Battambang, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header Navigation */
+header {
+    background: #090d16;
+    color: #fff;
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #00f2fe;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 1.4rem;
+    color: #00f2fe;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #00f2fe;
+}
+
+.lang-switch button {
+    background: #00f2fe;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #090d16;
+    transition: transform 0.2s;
+}
+
+.lang-switch button:hover {
+    transform: scale(1.05);
+}
+
+/* Page Banner */
+.page-banner {
+    background: linear-gradient(135deg, #090d16 0%, #1e293b 100%);
+    text-align: center;
+    padding: 4.5rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(0, 242, 254, 0.15);
+    color: #00f2fe;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(0, 242, 254, 0.3);
+}
+
+.page-banner h2 {
+    font-size: 2.3rem;
+    color: #f8fafc;
+    margin-bottom: 0.75rem;
+}
+
+.motto-text {
+    color: #00f2fe;
+    font-style: italic;
+    font-size: 1.15rem;
+}
+
+/* Contact Section */
+.section {
+    padding: 4rem 0;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.section-heading {
+    font-size: 1.75rem;
+    color: #00f2fe;
+    margin-bottom: 0.85rem;
+}
+
+.lead-copy {
+    color: #94a3b8;
+    margin-bottom: 1.75rem;
+}
+
+.info-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.info-card {
+    background: #1e293b;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.info-icon {
+    font-size: 1.5rem;
+    color: #00f2fe;
+    margin-top: 0.2rem;
+}
+
+.info-card h4 {
+    color: #f8fafc;
+    font-size: 1.1rem;
+    margin-bottom: 0.35rem;
+}
+
+.info-card p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* Form Card */
+.form-card {
+    background: #1e293b;
+    padding: 2.25rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.form-title {
+    color: #00f2fe;
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    color: #cbd5e1;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    color: #f8fafc;
+    font-size: 0.95rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #00f2fe;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 0.85rem 1.25rem;
+    background: #00f2fe;
+    color: #090d16;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background: #00c6ff;
+}
+
+.confirmation-box {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 10px;
+    background: #090d16;
+    border: 1px solid #00f2fe;
+    text-align: center;
+}
+
+.confirmation-box i {
+    font-size: 2rem;
+    color: #00f2fe;
+    margin-bottom: 0.6rem;
+}
+
+.confirmation-box p {
+    color: #e2e8f0;
+    margin-bottom: 1rem;
+}
+
+.btn-reset {
+    padding: 0.6rem 1.2rem;
+    background: transparent;
+    color: #00f2fe;
+    border: 1px solid #00f2fe;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-reset:hover {
+    background: rgba(0, 242, 254, 0.12);
+}
+
+/* Footer */
+footer {
+    background: #05080f;
+    color: #94a3b8;
+    padding: 3rem 0 1rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-content a {
+    color: #00f2fe;
+    text-decoration: none;
+}
+
+.social-icons a {
+    color: #e2e8f0;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #00f2fe;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 1rem;
+    font-size: 0.85rem;
+}
